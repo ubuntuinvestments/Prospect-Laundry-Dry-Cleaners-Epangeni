@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prospect Laundry & Dry Cleaners | Empangeni</title>
+<meta name="description" content="Prospect Laundry & Dry Cleaners in Empangeni. Wash, dry and iron, dry cleaning, bedding, sneaker cleaning, alterations and delivery. Call 035 772 2878.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#2f9bf0;--deep:#0b3d8f;--navy:#06224f;--gold:#f2c230;--rose:#e8326b;--foam:#f2f9ff;
+--script:'Great Vibes',cursive;--body:'Figtree',Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--navy);line-height:1.6;font-size:1.05rem;overflow-x:hidden;
+background:linear-gradient(180deg,#bfe3ff 0,#e9f5ff 38%,#f6fbff 100%) fixed}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+
+header{position:sticky;top:0;z-index:30;background:rgba(6,34,79,.88);backdrop-filter:blur(14px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 0;flex-wrap:wrap}
+.brand{font-family:var(--script);font-size:2rem;color:var(--gold);text-decoration:none;text-shadow:0 2px 0 #7a5a00;line-height:1.1}
+nav ul{list-style:none;padding:0;display:flex;gap:1.4rem;align-items:center}
+nav ul a{text-decoration:none;font-weight:600;color:#e6f2ff}
+nav ul a:hover{color:var(--gold)}
+
+.key{display:inline-block;padding:.9rem 1.7rem;border-radius:14px;font-weight:800;text-decoration:none;transition:transform .12s,box-shadow .12s}
+.key-rose{background:linear-gradient(180deg,#ff6b99,var(--rose) 50%,#b8184a);color:#fff;box-shadow:0 6px 0 #7e0f31,0 14px 22px rgba(6,34,79,.4),inset 0 2px 0 rgba(255,255,255,.5)}
+.key-glass{background:linear-gradient(180deg,#fff,#d9eeff);color:var(--deep);box-shadow:0 6px 0 #7fb2e0,0 14px 22px rgba(6,34,79,.3),inset 0 2px 0 #fff}
+.key:hover{transform:translateY(-2px)}
+.key:active{transform:translateY(5px);box-shadow:0 1px 0 #7e0f31}
+
+/* hero */
+.hero{padding:3.5rem 0 5rem;perspective:1500px;position:relative}
+.hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center}
+.scene{transform-style:preserve-3d;transform:rotateX(var(--py,0deg)) rotateY(var(--px,0deg));transition:transform .15s ease-out}
+.hero h1{font-weight:800;font-size:clamp(2.7rem,8vw,5.6rem);line-height:1;letter-spacing:-.02em;color:var(--gold);transform:translateZ(80px);
+text-shadow:1px 1px 0 #d9a900,2px 2px 0 #c49700,3px 3px 0 #b08600,4px 4px 0 #9c7600,5px 5px 0 #886700,6px 6px 0 #745800,8px 16px 22px rgba(6,34,79,.55)}
+.hero .script{font-family:var(--script);font-size:clamp(2rem,5vw,3.2rem);color:var(--deep);transform:translateZ(50px);margin-bottom:.4rem;text-shadow:0 2px 0 #fff}
+.hero p{max-width:46ch;margin:1.4rem 0 2rem;font-size:1.2rem;transform:translateZ(40px)}
+.actions{display:flex;gap:1.2rem;flex-wrap:wrap;transform:translateZ(60px)}
+.shop{border-radius:22px;overflow:hidden;box-shadow:0 2px 0 #fff inset,0 0 0 6px #fff,0 0 0 8px rgba(11,61,143,.25),14px 18px 0 rgba(11,61,143,.25),0 50px 70px rgba(6,34,79,.45);transform:rotateY(-10deg) rotateX(3deg) translateZ(30px);transition:transform .2s}
+.shop img{width:100%}
+.shop::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.35),transparent 40%);pointer-events:none}
+.shopwrap{position:relative}
+.bubble{position:absolute;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 30% 28%,#fff 0,rgba(255,255,255,.75) 8%,rgba(160,215,255,.25) 40%,rgba(47,155,240,.18) 70%,rgba(255,255,255,.6) 100%);box-shadow:inset -6px -8px 14px rgba(47,155,240,.35),0 12px 24px rgba(6,34,79,.2)}
+.b1{width:90px;height:90px;top:-30px;left:-35px}
+.b2{width:56px;height:56px;bottom:20px;right:-20px}
+.b3{width:36px;height:36px;top:40%;left:-45px}
+@media(prefers-reduced-motion:no-preference){
+.b1{animation:float 6s ease-in-out infinite}.b2{animation:float 7s ease-in-out infinite 1s}.b3{animation:float 5s ease-in-out infinite .5s}
+@keyframes float{50%{transform:translateY(-18px)}}}
+
+section{padding:4.5rem 0}
+h2{font-weight:800;font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.1;letter-spacing:-.01em;margin-bottom:1rem;color:var(--navy)}
+.lead{max-width:56ch;margin-bottom:2.5rem}
+.stage{perspective:1200px}
+.tilt{transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s ease-out;position:relative}
+
+.band{background:var(--deep);color:#fff;padding:2.4rem 0}
+.band .wrap{display:flex;justify-content:space-around;gap:1.5rem;flex-wrap:wrap;text-align:center}
+.band b{display:block;font-size:2.2rem;line-height:1.1;color:var(--gold);text-shadow:0 3px 0 #5a4300}
+
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem}
+.slab{padding:1.5rem 1.3rem;border-radius:18px;background:linear-gradient(160deg,#fff,#e1f1ff);border:1px solid #fff;font-weight:600;
+box-shadow:0 2px 0 #fff inset,5px 5px 0 #9ccbf3,10px 12px 0 #6fb0e8,0 30px 40px rgba(6,34,79,.25);overflow:hidden;transform-style:preserve-3d}
+.slab span{display:block;transform:translateZ(30px)}
+.slab::before{content:"";position:absolute;inset:0;background:radial-gradient(14rem 10rem at var(--mx,30%) var(--my,10%),rgba(255,255,255,.9),transparent 60%);pointer-events:none}
+.slab::after{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--rose)}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.frame{border-radius:18px;overflow:hidden;background:#fff;padding:8px;box-shadow:0 2px 0 #fff inset,0 0 0 1px rgba(11,61,143,.2),8px 10px 0 rgba(11,61,143,.2),0 40px 50px rgba(6,34,79,.35)}
+.frame img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+
+.delivery{background:var(--navy);color:#e6f2ff}
+.delivery h2{color:var(--gold);text-shadow:0 3px 0 #5a4300}
+.delivery .grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.delivery .duo{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.delivery .frame img{aspect-ratio:3/4}
+.delivery p{max-width:50ch;margin-bottom:1rem}
+
+.contact{text-align:center}
+.contact .lead{margin-inline:auto}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;max-width:1000px;margin:0 auto}
+.card{display:block;padding:2rem 1.2rem;border-radius:18px;text-decoration:none;background:linear-gradient(160deg,#fff,#dcecff);border:1px solid #fff;box-shadow:0 2px 0 #fff inset,6px 6px 0 #8bbfee,0 30px 40px rgba(6,34,79,.25);overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(14rem 10rem at var(--mx,50%) var(--my,0%),rgba(242,194,48,.45),transparent 60%);pointer-events:none}
+.card b{display:block;font-size:1.3rem;color:var(--rose);transform:translateZ(30px)}
+.card span{display:block;transform:translateZ(20px);word-break:break-word}
+
+footer{background:var(--navy);color:#a9c4e8;text-align:center;padding:2rem 0;font-size:.95rem}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:900px){
+.hero .grid,.delivery .grid,.cards{grid-template-columns:1fr}
+.services{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr 1fr}
+.shop{transform:none}section{padding:3.5rem 0}.hero h1{text-shadow:1px 1px 0 #b08600,3px 3px 0 #886700,5px 7px 0 #745800,6px 12px 16px rgba(6,34,79,.5)}}
+@media(max-width:560px){.services,.gallery{grid-template-columns:1fr}.band b{font-size:1.8rem}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#top">Prospect Laundry</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Our shop</a></li>
+      <li><a href="#delivery">Delivery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap grid">
+      <div class="scene" id="scene">
+        <div class="script">Prospect Laundry &amp; Dry Cleaners</div>
+        <h1>Wash. Dry. Iron.</h1>
+        <p>Fresh, folded and wrapped, ready for you to collect. Serving Empangeni and nearby areas, with delivery available.</p>
+        <div class="actions">
+          <a class="key key-rose" href="tel:+27357722878">Call 035 772 2878</a>
+          <a class="key key-glass" href="#services">See our services</a>
+        </div>
+      </div>
+      <div class="shopwrap">
+        <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+        <div class="shop" style="position:relative"><img src="images/shopfront.webp" alt="Prospect Laundry shopfront with the Wash, Dry, Iron sign"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <div><b>4.7 stars</b>from 12 Google reviews</div>
+      <div><b>Wash, dry, iron</b>all under one roof</div>
+      <div><b>Delivery</b>to your door</div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Everything your clothes and bedding need</h2>
+      <p class="lead">From daily wash and fold to party dresses and sneakers, we handle it carefully.</p>
+      <div class="services stage">
+        <div class="slab tilt"><span>Laundry wash and fold</span></div>
+        <div class="slab tilt"><span>Dry cleaning</span></div>
+        <div class="slab tilt"><span>Ironing</span></div>
+        <div class="slab tilt"><span>General clothes drying</span></div>
+        <div class="slab tilt"><span>General bedding cleaning</span></div>
+        <div class="slab tilt"><span>Baby clothes cleaning</span></div>
+        <div class="slab tilt"><span>Party dress cleaning</span></div>
+        <div class="slab tilt"><span>Leather and suede cleaning</span></div>
+        <div class="slab tilt"><span>Sneakers and trainers cleaning</span></div>
+        <div class="slab tilt"><span>Bags and floor carpet cleaning</span></div>
+        <div class="slab tilt"><span>Clothing alterations and repairs</span></div>
+        <div class="slab tilt"><span>Stretch tent washing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" style="padding-top:1rem">
+    <div class="wrap">
+      <h2>Inside Prospect Laundry</h2>
+      <p class="lead">Every order is sorted, labelled, cleaned and wrapped before you collect it.</p>
+      <div class="gallery stage">
+        <div class="frame tilt"><img src="images/shelves.webp" alt="Shelves of clean, wrapped bedding and clothes" loading="lazy"></div>
+        <div class="frame tilt"><img src="images/rack.webp" alt="Dry cleaned garments hanging in protective bags" loading="lazy"></div>
+        <div class="frame tilt"><img src="images/baskets.webp" alt="Customer laundry baskets labelled and waiting to be washed" loading="lazy"></div>
+        <div class="frame tilt"><img src="images/counter.webp" alt="The shop counter beside shelves of wrapped blankets" loading="lazy"></div>
+        <div class="frame tilt"><img src="images/attendant.webp" alt="A Prospect Laundry team member handling a dry cleaned garment" loading="lazy" style="object-position:50% 30%"></div>
+        <div class="frame tilt"><img src="images/van.webp" alt="A Prospect Laundry team member beside the delivery van" loading="lazy" style="object-position:50% 40%"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="delivery" id="delivery">
+    <div class="wrap grid stage">
+      <div>
+        <h2>We deliver</h2>
+        <p>Can't make it to the shop? Our delivery van brings your clean laundry to you.</p>
+        <p>We also do bulk and business laundry for companies, football clubs, salons and B&amp;Bs. Call us to arrange it.</p>
+        <div class="actions" style="margin-top:1.8rem"><a class="key key-rose" href="tel:+27357722878">Ask about delivery</a></div>
+      </div>
+      <div class="duo">
+        <div class="frame tilt"><img src="images/van.webp" alt="Prospect Laundry delivery van with a team member" loading="lazy"></div>
+        <div class="frame tilt"><img src="images/attendant.webp" alt="Team member holding a dry cleaned garment" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Visit or call us</h2>
+      <p class="lead">Behind Shell garage, 4 Kerk Street (Domino building), Fairview, Empangeni, 3880.</p>
+      <div class="cards stage">
+        <a class="card tilt" href="tel:+27357722878"><b>Call</b><span>035 772 2878</span></a>
+        <a class="card tilt" href="https://www.google.com/maps/search/?api=1&query=Prospect+Laundry+and+Dry+Cleaners+4+Kerk+Street+Fairview+Empangeni"><b>Directions</b><span>Open in Google Maps</span></a>
+        <a class="card tilt" href="https://www.google.com/maps/search/?api=1&query=Prospect+Laundry+and+Dry+Cleaners+Empangeni"><b>Reviews</b><span>4.7 stars on Google</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">&copy; <span id="yr">2026</span> Prospect Laundry &amp; Dry Cleaners, Empangeni.</div></footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+var fine=window.matchMedia('(pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(fine){
+  document.querySelectorAll('.tilt').forEach(function(el){
+    el.addEventListener('pointermove',function(e){
+      var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      el.style.setProperty('--ry',((x-.5)*14)+'deg');el.style.setProperty('--rx',((.5-y)*14)+'deg');
+      el.style.setProperty('--mx',(x*100)+'%');el.style.setProperty('--my',(y*100)+'%');
+    });
+    el.addEventListener('pointerleave',function(){el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg');});
+  });
+  var scene=document.getElementById('scene');
+  document.querySelector('.hero').addEventListener('pointermove',function(e){
+    scene.style.setProperty('--px',((e.clientX/innerWidth-.5)*6)+'deg');
+    scene.style.setProperty('--py',(-(e.clientY/innerHeight-.5)*4)+'deg');
+  });
+}
+</script>
+</body>
+</html>
